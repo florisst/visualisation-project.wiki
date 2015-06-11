@@ -4,7 +4,7 @@ Welcome to the visualisation-project wiki!
 * Het script op de pagina is zo aangepast dat het de benodigde data laadt, afhankelijk van welke knop in het keuze menu er uiteindelijk aangeklikt wordt. De wedstrijd "Westelijke 2015, zaterdag, voorwedstrijden" zal de standaard zijn.
 * De eerste stapjes in de visualisatie zijn gemaakt, de assen invoegen.
 
-# Dinsdag 8-06-2015#
+# Dinsdag 9-06-2015#
 ### Vandaag gerealiseerde punten zijn: ###
 * Als de pagina geladen wordt ziet men voorlopig een leeg SVG vlak.
 * Zodra er een wedstrijd en een dag gekozen worden wordt er een scatterplot getekend in dit SVG vlak.
@@ -13,3 +13,17 @@ Welcome to the visualisation-project wiki!
 ### Eerst volgende stappen ###
 * Volgende stap is de tooltip in orde maken
 * Daarop volgende stap is het maken van een variabele pijl in de windroos.
+
+# Woensdag 10-06-2015#
+* Koste wat tijd om de tooltip voor een hele heat te updaten omdat de hele heat bij elkaar gezocht moest worden vanuit de data.
+Niet helemaal gelukt de tooltip voor elkaar te krijgen vandaag
+
+# Donderdag 11-06-2015#
+* Verder gegaan met de half werkende tooltip van een hele heat. Omdat een aantal dingen gister al uitgezocht waren ging dit redelijk voorspoedig.
+* Als men met de muis over een ploeg gaat verschijnt er een tweede tooltip, naast de ander. Deze tooltip bevat informatie over een specifieke ploeg. De inhoud wordt geupdate maar lijkt nog niet helemaal te kloppen dus is nog een dingetje om naar te kijken.
+
+##To do##
+Er moet een pijl worden getekend in de windroos, de svg zit al op de juiste plek en staat voorlopig op een opacity van 0.5 zodat tijdens constructie goed te zien is of de pijl goed zit of niet.
+Als de pijl werkt is het de bedoeling dat alleen de pijl zichtbaar is en het svg-element zelf niet.
+
+Er  moet nog een selectie mogelijkheid komen voor het type wedstrijd.

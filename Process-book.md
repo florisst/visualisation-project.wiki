@@ -23,7 +23,7 @@ Niet helemaal gelukt de tooltip voor elkaar te krijgen vandaag
 * Als men met de muis over een ploeg gaat verschijnt er een tweede tooltip, naast de ander. Deze tooltip bevat informatie over een specifieke ploeg. De inhoud wordt geupdate maar lijkt nog niet helemaal te kloppen dus is nog een dingetje om naar te kijken.
 
 ##To do##
-Er moet een pijl worden getekend in de windroos, de svg zit al op de juiste plek en staat voorlopig op een opacity van 0.5 zodat tijdens constructie goed te zien is of de pijl goed zit of niet.
+* Er moet een pijl worden getekend in de windroos, de svg zit al op de juiste plek en staat voorlopig op een opacity van 0.5 zodat tijdens constructie goed te zien is of de pijl goed zit of niet.
 Als de pijl werkt is het de bedoeling dat alleen de pijl zichtbaar is en het svg-element zelf niet.
 
-Er  moet nog een selectie mogelijkheid komen voor het type wedstrijd.
+* Er  moet nog een selectie mogelijkheid komen voor het type wedstrijd.

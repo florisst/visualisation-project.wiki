@@ -18,6 +18,8 @@ Welcome to the visualisation-project wiki!
 * Koste wat tijd om de tooltip voor een hele heat te updaten omdat de hele heat bij elkaar gezocht moest worden vanuit de data.
 Niet helemaal gelukt de tooltip voor elkaar te krijgen vandaag
 
+Code review: veel verschillende functies waarvan het wel duidelijk is wat er gebeurt door de gekozen namen maar wel lastig het hele plaatje te volgen. In de HTML de scipts bovenaan zetten.
+
 # Donderdag 11-06-2015#
 * Verder gegaan met de half werkende tooltip van een hele heat. Omdat een aantal dingen gister al uitgezocht waren ging dit redelijk voorspoedig.
 * Als men met de muis over een ploeg gaat verschijnt er een tweede tooltip, naast de ander. Deze tooltip bevat informatie over een specifieke ploeg. De inhoud wordt geupdate maar lijkt nog niet helemaal te kloppen dus is nog een dingetje om naar te kijken.
@@ -27,3 +29,8 @@ Niet helemaal gelukt de tooltip voor elkaar te krijgen vandaag
 Als de pijl werkt is het de bedoeling dat alleen de pijl zichtbaar is en het svg-element zelf niet.
 
 * Er  moet nog een selectie mogelijkheid komen voor het type wedstrijd.
+
+# Vrijdag 12-06-2015#
+Bij het kiezen van een wedstrijd wordt er een pijl getekend in de windroos.
+
+Uit de presentatie kwam naar voren dat het misschien een goed idee is om de scatter plot te draaien zodat deze verticaal staat in plaats van horizontaal. 

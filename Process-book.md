@@ -43,4 +43,5 @@ Uit de presentatie kwam naar voren dat het misschien een goed idee is om de scat
 * Er is een beetje geschoven met de verschillende onderdelen op de html pagina. Het is de bedoeling om de header op de zelfde plek te houden zodat ten alle tijden de windroos zichtbaar is. Voorlopig lukt dit nog niet helemaal.
 
 # Dinsdag 16-06-2015#
+* Nieuwe functies aangemaakt waardoor een type wedstrijd gekozen moet worden voordat de grafiek getekend wordt. Schakeling tussen alleen voorwedstrijden dan wel finales en voorwedstrijden en finales verloopt soepel, de  juiste grafiek wordt getekend.
  

@@ -31,6 +31,16 @@ Als de pijl werkt is het de bedoeling dat alleen de pijl zichtbaar is en het svg
 * Er  moet nog een selectie mogelijkheid komen voor het type wedstrijd.
 
 # Vrijdag 12-06-2015#
-Bij het kiezen van een wedstrijd wordt er een pijl getekend in de windroos.
+* Bij het kiezen van een wedstrijd wordt er een pijl getekend in de windroos en gedraaid naar de windrichting.
+* Bij een muis beweging over een data punt wordt nu een extra tooltip getoond met daar in informatie over de betreffende ploeg. Namelijk de positie op de 500, 1000, 1500 en de 2000 meter gecombineerd met de tijden.
+NADEEL: niet altijd wordt de juiste ploeg weergegeven.
 
-Uit de presentatie kwam naar voren dat het misschien een goed idee is om de scatter plot te draaien zodat deze verticaal staat in plaats van horizontaal. 
+Uit de presentatie kwam naar voren dat het misschien een goed idee is om de scatter plot te draaien zodat deze verticaal staat in plaats van horizontaal.
+
+# Maandag 15-06-2015#
+*  Scatter plot is 90graden gedraaid waardoor hij verticaal staat in plaats van horizontaal. Er moeten nog een aantal dingen aan de scatter plot geschaafd worden, zo heeft de Y-as nu geen duidelijke as.
+* Het probleem met de specifieke tooltip van ploegen in opgelost, er wordt nu correct de ploeg weergegeven.
+* Er is een beetje geschoven met de verschillende onderdelen op de html pagina. Het is de bedoeling om de header op de zelfde plek te houden zodat ten alle tijden de windroos zichtbaar is. Voorlopig lukt dit nog niet helemaal.
+
+# Dinsdag 16-06-2015#
+ 

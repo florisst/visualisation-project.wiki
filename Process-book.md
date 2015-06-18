@@ -59,3 +59,4 @@ Uit de presentatie kwam naar voren dat het misschien een goed idee is om de scat
 # Donderdag 18-06-2015#
 * Indeling van de crew-tooltip aangepast: Nu een div in een div waarvan de content aangepast wordt.
 * Variabelen die in de crew-tooltip aangepast: nu losse variabelen voor zowel de positie als de tijd van de intervallen 500m, 1000m, 1500m en finish. Zodat deze los in de verschillende div's gezet kunnen worden.
+* in de functie updateHeatTooltip zijn de verschillende ploegnamen in 1 array gezet met de naam baan. De array wordt afgelopen en voor elke baan waar er geen ploegnaam in staat wordt de waarde ----- zodat dit kan worden weergegeven in de tooltip ipv "undefined".

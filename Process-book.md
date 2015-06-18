@@ -45,8 +45,14 @@ Uit de presentatie kwam naar voren dat het misschien een goed idee is om de scat
 # Dinsdag 16-06-2015#
 * Nieuwe functies aangemaakt waardoor een type wedstrijd gekozen moet worden voordat de grafiek getekend wordt. Schakeling tussen alleen voorwedstrijden dan wel finales en voorwedstrijden en finales verloopt soepel, de  juiste grafiek wordt getekend.
 
-# Woensdag 16-06-2015#
+# Woensdag 17-06-2015#
+### code review ###
+* Er zijn meerdere load-functies die gebruik maken van een queue, kan ook in 1 keer.
+* Er staan grote functies en helper functies door elkaar, geordend op wanneer ze zijn toegevoegd en niet zo zeer op relevantie. Code een stuk leesbaarder als dit geordend wordt op relevantie.
+* commentaar en namen van variabelen houden het leesbaar  
+
 * Een nieuwe pijl (groen) wordt getekend in de windroos en is doorzichtig, wanneer men met de muis over de scatter plot beweegt wordt de tijd die bij die muis-coördinaten hoort gebruikt om de windrichting per uur uit een array te lezen. De richting van de groene pijl in de windroos wordt aangepast op dat uur.
 
 * Bij het navigeren door de verschillende wedstrijden en dagen komt het voor dat er meerdere grafieken over elkaar getekend worden waar een grote chaos ontstaat. Het hele script is op een andere manier opgeschreven (in drawscatter.js ipv WillemAlexander.js) Het lijkt er op dat het nu opgelost is. De data wordt hier in 1x ook ingeladen in het script ipv per wedstrijd.
- 
+
+# Donderdag 18-06-2015#

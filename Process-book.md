@@ -57,3 +57,5 @@ Uit de presentatie kwam naar voren dat het misschien een goed idee is om de scat
 * Bij het navigeren door de verschillende wedstrijden en dagen komt het voor dat er meerdere grafieken over elkaar getekend worden waar een grote chaos ontstaat. Het hele script is op een andere manier opgeschreven (in drawscatter.js ipv WillemAlexander.js) Het lijkt er op dat het nu opgelost is. De data wordt hier in 1x ook ingeladen in het script ipv per wedstrijd.
 
 # Donderdag 18-06-2015#
+* Indeling van de crew-tooltip aangepast: Nu een div in een div waarvan de content aangepast wordt.
+* Variabelen die in de crew-tooltip aangepast: nu losse variabelen voor zowel de positie als de tijd van de intervallen 500m, 1000m, 1500m en finish. Zodat deze los in de verschillende div's gezet kunnen worden.

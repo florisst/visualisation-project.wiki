@@ -60,3 +60,6 @@ Uit de presentatie kwam naar voren dat het misschien een goed idee is om de scat
 * Indeling van de crew-tooltip aangepast: Nu een div in een div waarvan de content aangepast wordt.
 * Variabelen die in de crew-tooltip aangepast: nu losse variabelen voor zowel de positie als de tijd van de intervallen 500m, 1000m, 1500m en finish. Zodat deze los in de verschillende div's gezet kunnen worden.
 * in de functie updateHeatTooltip zijn de verschillende ploegnamen in 1 array gezet met de naam baan. De array wordt afgelopen en voor elke baan waar er geen ploegnaam in staat wordt de waarde ----- zodat dit kan worden weergegeven in de tooltip ipv "undefined".
+* Als men over de pagina scrollt was het de bedoeling dat de header vast zou blijven staan op zijn plaats en de section hier onder door schoof. 
+Echter bleek dit niet de beste oplossing dus is er voor gekozen om de header mee te laten scrollen met de rest van de pagina. Hierdoor is meer van de visualisatie te zien.
+* Als men de muis over de scatter beweegt was er al een verandering in richting van de pijl te zien maar nu is er ook in de infobox een update van de windsnelheid en de maximale windstoot.

@@ -66,3 +66,4 @@ Echter bleek dit niet de beste oplossing dus is er voor gekozen om de header mee
 
 # Vrijdag 18-06-2015#
 * Een conclusie blokje staat onderaan de pagina weergegeven
+* Bij het kiezen van een dag werd de data van het hele weekend weggegooid. Bedacht je toch de andere dag te willen zien, werd er een lege grafiek getekend. Dit is aangepast waardoor de data behouden blijft.

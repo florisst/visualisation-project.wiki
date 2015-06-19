@@ -63,3 +63,6 @@ Uit de presentatie kwam naar voren dat het misschien een goed idee is om de scat
 * Als men over de pagina scrollt was het de bedoeling dat de header vast zou blijven staan op zijn plaats en de section hier onder door schoof. 
 Echter bleek dit niet de beste oplossing dus is er voor gekozen om de header mee te laten scrollen met de rest van de pagina. Hierdoor is meer van de visualisatie te zien.
 * Als men de muis over de scatter beweegt was er al een verandering in richting van de pijl te zien maar nu is er ook in de infobox een update van de windsnelheid en de maximale windstoot.
+
+# Vrijdag 18-06-2015#
+* Een conclusie blokje staat onderaan de pagina weergegeven

@@ -68,3 +68,10 @@ Echter bleek dit niet de beste oplossing dus is er voor gekozen om de header mee
 * Een conclusie blokje staat onderaan de pagina weergegeven
 * Bij het kiezen van een dag werd de data van het hele weekend weggegooid. Bedacht je toch de andere dag te willen zien, werd er een lege grafiek getekend. Dit is aangepast waardoor de data behouden blijft.
 * Bij het selecteren van een andere wedstrijd wordt de windinformatie en de windpijl weggehaald omdat er geen dag geselecteerd is.
+
+
+# Dinsdag 23-06-2015#
+* Tooltips omgedraaid omdat men leest van links naar rechts. de heat-tooltip is het meest zichtbaar en staat nu links georiënteerd.
+* Padding toegevoegd aan de tooltip.
+* kleuren zijn iets aangepast.
+* De SVG wordt nu weggehaald op het moment dat er een nieuwe wedstrijd aangeklikt wordt. Dit om te voorkomen dat een tooltip te zien zou kunnen zijn op het moment dat er geen grafiek wordt weergegeven

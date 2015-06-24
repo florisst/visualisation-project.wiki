@@ -75,3 +75,9 @@ Echter bleek dit niet de beste oplossing dus is er voor gekozen om de header mee
 * Padding toegevoegd aan de tooltip.
 * kleuren zijn iets aangepast.
 * De SVG wordt nu weggehaald op het moment dat er een nieuwe wedstrijd aangeklikt wordt. Dit om te voorkomen dat een tooltip te zien zou kunnen zijn op het moment dat er geen grafiek wordt weergegeven
+
+# Woensdag 24-06-2015#
+Code onder de loop genomen na aanleiding van de code review.
+* aantal variabelen bovenaan global gedefinieerd.
+* vaker white space tussen blokjes code en comment wat dat stukje doet.
+* multiline comments boven functies.

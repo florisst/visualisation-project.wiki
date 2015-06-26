@@ -81,3 +81,8 @@ Code onder de loop genomen na aanleiding van de code review.
 * aantal variabelen bovenaan global gedefinieerd.
 * vaker white space tussen blokjes code en comment wat dat stukje doet.
 * multiline comments boven functies.
+
+# Donderdag 24-06-2015#
+Twee kleine bugs zijn uit de visualisatie gehaald.
+* De muis moest op precies de juiste plek staan om correct de twee verschillende tooltips te laten zien, althans met gelijke data. Zodra de muis net onder het midden van een data punt stond rekende hij dit al alsof je het datapunt voorbij was en dus naar de volgende heat keek. Dit is opgelost door de y-coördinaten van de muis met 10 pixels te verschuiven alvorens terug te rekenen naar de tijd en de data.
+* De heat-tooltip werkte niet voor de eerste heat in de grafiek omdat de functie een index mee krijgt en voor 5 plekken voor en na deze index in de data array kijkt of deze punten dezelfde heat betreffen. Echter voor de eerste heat krijgt de functie een index van 0 mee. Met een ingebouwde if-statement dat als de index lager dan 6 is er alleen 5 plekken verder gekeken hoeft te worden en terug tellen niet nodig is werkt de tooltip wel voor de eerste heat al.
